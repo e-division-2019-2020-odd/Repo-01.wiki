@@ -37,12 +37,14 @@
 |1|The machine should be automatic|
 |2|The machine should be safety|
 |3|The machine should be stable|
+|4|The machine should be able to carry heavy weight|
 
-|Objective|Automatic|safety|stable|
-|----|----|----|----|
-|Automatic|-|0|0|
- |safety|1|-|0|
-|stable|1|1|-|
+|Objective|Automatic|safety|stable|able to carry heavy weight|
+|-----|-----|-----|-----|-----|
+|Automatic|-|0|0|1|
+ |safety|1|-|0|0|
+|stable|1|1|-|0|
+|able to carry heavy weight|0|0|0|-|
 
 1.1 priority wise objectives
 
