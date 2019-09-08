@@ -195,7 +195,7 @@ Forklift is a small industrial vehicle, having a power operated forked platform 
 
 Forklifts are powered by electric battery or combustion engines. Some Forklifts allow the operators to sit while driving and operating the machine while others require the operator to stand. It is being extensively used throughout the industry for transporting materials and goods.
 
-ource to counterweight are essential for the forklift to function efficiently.
+source to counterweight are essential for the forklift to function efficiently.
 
 1. **Truck Frame**
 
