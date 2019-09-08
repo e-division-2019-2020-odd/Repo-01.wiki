@@ -1,10 +1,11 @@
- # 1) Need statement:  A factory need a machine to load heavy weight items from one place and to unload on another place so that it can reduce work of labor .
+ #  1) Need statement:  
+##  A factory need a machine to load heavy weight items from one place and to unload on another place so that it can reduce work of labor .
 
-## 2) Designers: Ritul shah, srajana shet, Purakaram patel
+##  2) Designers: Ritul shah, srajana shet, Purakaram patel
 
-## 3)Clients: Neha
+##  3)Clients: Neha
 
-## 4)Users: Factory labors
+##  4)Users: Factory labors
 
 |Questions such as|Answer|Objective|Function|Constraints|
 |-----|-----|-----|-----|-----|
@@ -17,8 +18,34 @@
 |7)Does it work on Gps Or need driver|it works on both Gps and driver|objective|||			
  |8)How much time it  take to make machine ready|it may take two weeks|||constraint|			
 |9)Does it has gear to change speed|yes it has|objective|||
-|10)does it is safer|yes|||constraint|
+|10)does it is safer|yes|objective|||
 |11)How much can it cost|less than 4000 thousand|||constraint|			
-|13)Does it show any indication if weight exceed than its limit|yes it show red light|||constraint|			
+|12)Does it show any indication if weight exceed than its limit|yes it show red light|||constraint|			
+|13)Will it make more sound|no we will use silencer in that|||constraint|
+|14)is it stable|yes|objective|||
+
+|Observation And From Lit.survey|Requirements|
+|--|--|
+|1)based on availability price in the market|The cost of machine should not exceed more than 4000|
+|2)for people to use in various places|its dimension should not exceed than 5ft,5ft, and 4ft by length,width and height|
+|3)certainly the client want some safety about machine|should be designed in a simple and easy way so that safety of machine can be done by anyone|
+|4)people want some instruction about work|the machine should has indicator to show work completion|
+|5)for easy to control by labor  what would be its speed|The maximum speed should be 20km/h|
+
+|Sl.no|Objectives|
+|--|--|
+|1|The machine should be automatic|
+|2|The machine should be safety|
+|3|The machine should be stable|
+
+|Objective|Automatic|safety|stable|
+|----|----|----|----|
+|Automatic|-|0|0|
+ |safety|1|-|0|
+|stable|1|1|-|
+
+1.1 priority wise objectives
+
+1)stable 2)safety 3)automatic
 
 
