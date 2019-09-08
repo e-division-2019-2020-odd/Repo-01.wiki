@@ -10,7 +10,7 @@
 |Questions such as|Answer|Objective|Function|Constraints|
 |-----|-----|-----|-----|-----|
 |1)How the loading and unloading machine will be used|It will be used as shifting items from one place to another|objective|||		
-|2)Till how much weight it  can lift|it can lift up to 80kg||function||			
+|2)Till how much weight it  can lift|it can lift up to 50kg||function||			
 |3)What will be the size of the machine|5ft,5ft,4ft,in length, width,and height respectively |||constraints|		
 |4)Can machine will be able to sense item automatically|yes|objective|||			
 |5)Does it work on electricity or has battery|it works on both||function||			
