@@ -271,26 +271,7 @@ The forklifts are very useful machines and can be seen in every warehouse and st
 
 #### Source: ** ** [**http://torcanlift.com/forklift-training-complete-handbook/**](http://torcanlift.com/forklift-training-complete-handbook/)
 
-The refered website are;
-
-1. [indianmart.com](http://www.indianmart.com)
-2. :com
-3. [https://www.researchgate.net/publication/280481710\_Industrial\_Solutions\_for\_LoadingUnloading\_Goods\_on\_a\_Full\_Electrical\_Freight\_Urban\_Robotic\_Vehicle](https://www.researchgate.net/publication/280481710_Industrial_Solutions_for_LoadingUnloading_Goods_on_a_Full_Electrical_Freight_Urban_Robotic_Vehicle)
-4. [https://www.google.com/search?q=existing+solution+of+loading+and+unloading+machine&amp;rlz=1C1CHBD\_enIN863IN863&amp;oq=ex&amp;aqs=chrome.1.69i59l3j69i57j0l2.2748j1j8&amp;sourceid=chrome&amp;ie=UTF-8#](https://www.google.com/search?q=existing+solution+of+loading+and+unloading+machine&amp;rlz=1C1CHBD_enIN863IN863&amp;oq=ex&amp;aqs=chrome.1.69i59l3j69i57j0l2.2748j1j8&amp;sourceid=chrome&amp;ie=UTF-8)
-5. [https://www.jungheinrich.in/your-solutions/applications/loading-unloading](https://www.jungheinrich.in/your-solutions/applications/loading-unloading)
-6. [https://youtu.be/QW5EUW0rOMg](https://youtu.be/QW5EUW0rOMg)
-7. [https://www.youtube.com/watch?v=cvT8JKsaRiY](https://www.youtube.com/watch?v=cvT8JKsaRiY)
-8. https://www.youtube.com/watch?v=D6pWuvCH8WE
-
-3. Have you gone through any DIY projects
-
-- https://www.youtube.com/watch?v=xfPX1CyQoW0
-- :https://www.youtube.com/watch?v=LB7mjzBOBJM
-- https://www.youtube.com/watch?v=IenYzlsAcU4&amp;t=6s
-- https://www.youtube.com/watch?v=Y0j2KNPzoeY&amp;t=21s
--  [https://www.youtube.com/watch?v=TxH0ZWI6\_5g](https://www.youtube.com/watch?v=TxH0ZWI6_5g)
-
-4. What all components &amp; sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
+3. What all components &amp; sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
 
 1. 1)Stand:
 
@@ -518,14 +499,54 @@ In this project, we have built a simple Robotic Arm, which is fully automated to
 ![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/diy1.jpg)
 
 
-Components
+
+
+Circuit diagram:
+
+![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/diy%201.gif)
+
+
+
+Components Used:
 Arduino Uno
 1000uF Capacitor (4 pieces)
 100nF Capacitor (4 pieces)
 Servo Motor (SG 90- four pieces)
 10K pot- Variable Resistor (4 pieces)
 Power Supply (5v- preferably two)
-2) 
+
+
+2) Pick N Place (Android Bot) (https://youtu.be/PA6PXERAPHs)
+Pick and Place robot is a basic level robot for beginners and leaders to learn all about the laws and concepts of Physics, Electronics and Mechanics, hence it helps one to inherit this knowledge as one is implementing it. It helps you to get feel of what robotics is all about.
+
+https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/diy%202.jpg
+
+Circuit Diagaram:
+https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/diy%202%20c.jpg
+
+Components Used:
+4 Geared Motors 
+4 Wheels with track belts and arm gripper.
+Arduino Uno R3 board (or any other arduino board)
+HC05 or HC06 Bluetooth module
+2 X L293D motor driver IC
+12V Battery.
+
+3) 
+Refrences:
+The refered website are;
+
+1. [indianmart.com](http://www.indianmart.com)
+2. :researchgate.com
+3. [https://www.researchgate.net/publication/280481710\_Industrial\_Solutions\_for\_LoadingUnloading\_Goods\_on\_a\_Full\_Electrical\_Freight\_Urban\_Robotic\_Vehicle](https://www.researchgate.net/publication/280481710_Industrial_Solutions_for_LoadingUnloading_Goods_on_a_Full_Electrical_Freight_Urban_Robotic_Vehicle)
+4. [https://www.google.com/search?q=existing+solution+of+loading+and+unloading+machine&amp;rlz=1C1CHBD\_enIN863IN863&amp;oq=ex&amp;aqs=chrome.1.69i59l3j69i57j0l2.2748j1j8&amp;sourceid=chrome&amp;ie=UTF-8#](https://www.google.com/search?q=existing+solution+of+loading+and+unloading+machine&amp;rlz=1C1CHBD_enIN863IN863&amp;oq=ex&amp;aqs=chrome.1.69i59l3j69i57j0l2.2748j1j8&amp;sourceid=chrome&amp;ie=UTF-8)
+5. [https://www.jungheinrich.in/your-solutions/applications/loading-unloading](https://www.jungheinrich.in/your-solutions/applications/loading-unloading)
+6. [https://youtu.be/QW5EUW0rOMg](https://youtu.be/QW5EUW0rOMg)
+7. [https://www.youtube.com/watch?v=cvT8JKsaRiY](https://www.youtube.com/watch?v=cvT8JKsaRiY)
+8. https://www.youtube.com/watch?v=D6pWuvCH8WE
+
+
+
 - Conclusion;
 
 The development of automatic loading &amp; unloading mechanism lead to the improvement in productivity by month reduction in the cycle time and reduction of operators that be utilized on other machine.
