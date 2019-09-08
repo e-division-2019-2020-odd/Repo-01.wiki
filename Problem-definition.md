@@ -48,6 +48,19 @@
 
 1.1 priority wise objectives
 
-1)stable 2)safety 3)automatic 4)able to carry heavy weight|
+1)stable 2)safety 3)automatic 4)able to carry heavy weight
+
+Problem definition statement
+version 1.1
+
+
+
+
+
+
+
+
+
+
 
 
