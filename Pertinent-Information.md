@@ -508,6 +508,24 @@ METHODOLOGY Considering the problem identified by detail study of the process in
 - This can be done further for decrease in the cost &amp; avoid it from getting corroded.
 - Carburization can be done on the plates in order to avoid corrosion.
 
+
+## DIY Projects
+Robotic Arm (https://circuitdigest.com/microcontroller-projects/diy-arduino-robotic-arm-tutorial)
+Robotic Arm is one of the popular concepts in the robotic community. Robotic arms are very common in industries where they are mainly used in assembly lines in manufacturing plants.
+In this project, we have built a simple Robotic Arm, which is fully automated to do certain tasks. Apart from the Microcontroller (we have used Arduino UNO) and servo motors, all other components that are part of the arm were collected from office scrap.
+
+
+![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/diy1.jpg)
+
+
+Components
+Arduino Uno
+1000uF Capacitor (4 pieces)
+100nF Capacitor (4 pieces)
+Servo Motor (SG 90- four pieces)
+10K pot- Variable Resistor (4 pieces)
+Power Supply (5v- preferably two)
+2) 
 - Conclusion;
 
 The development of automatic loading &amp; unloading mechanism lead to the improvement in productivity by month reduction in the cycle time and reduction of operators that be utilized on other machine.
