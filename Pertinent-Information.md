@@ -247,15 +247,15 @@ The Mast is a vertical part that lifts up and pushes down the loads. The Mast co
 
 ### **Forklifts Are Basically Used At:**
 
-**#1. Construction Sites**
+**1. Construction Sites**
 
-**#2. Warehouses**
+**2. Warehouses**
 
 **3.Recycling Operations**
 
-**#4. Dockyards**
+**4. Dockyards**
 
-**#5.Snow Plows**
+**5.Snow Plows**
 
 **Benefits:**
 
@@ -477,10 +477,9 @@ METHODOLOGY Considering the problem identified by detail study of the process in
 2. 2)Suitable for small component industries
 3. 3)Compressor required
 
--
-### F
 
-### uture Scope:
+
+### Future Scope:
 
 
 ###
@@ -664,4 +663,4 @@ The development of automatic loading &amp; unloading mechanism lead to the impro
 1
 
 #
- Pertinate gathering
+Gathering Pertinate Information
