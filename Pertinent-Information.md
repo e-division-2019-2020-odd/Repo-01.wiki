@@ -532,9 +532,94 @@ HC05 or HC06 Bluetooth module
 2 X L293D motor driver IC
 12V Battery.
 
-3) 
+3) ForkLift 
+This robot is based on the basic mechanism of forklift.This forklift (DIY Project) can lift wooden cubes and place it to a given place. 
+
+![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/Diy%203.jpg)
+
+![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/Diy%203%20s.jpg)
+
+
+Wire Schematic Diagram
+
+![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/Diy%203%20w.jpg)
+
+
+
+Components Used:
+4 GHZ Spektrum AR6000 DSM DuaLink 6-Channel Park Flyer Receiver
+Spektrum DX6 DSM 6CH Park Flyer System
+Sabertooth Dual 25A Motor Driver
+HM-50 Waterproof Marine ESC Electric Speed Controller for R/C Model Boats
+Scooter Motor 12Volts120W, DC Motor.
+12V Brushless Motor
+15 amp 32 volts fuse
+Small Pulley
+Drawer Rails
+Sheet Metal
+Scrap pieces of wood
+Two Tires.
+
+4) Claw Machine     (https://youtu.be/nDb7dWiCv1U)
+
+The claw machine functions just like traditional claw machines in arcades, except my machine gives you more control and fairness. The game is based on a timer (there is an LCD indicating how much time is left) which is set to 55 seconds. Insert a quarter (can be set to free-play), and press start. You have 55 seconds to move and position the claw, grab a prize, return it to the "prize chute" and go for more. Once time runs out the claw closes, the gantry moves back to the 'home position' and the claw then opens dropping anything it might be carrying. Unlike the traditional Arcade claw machines, my DIY version gives you full control over this claw in the X,Y,Z axis and the claw grip itself. The only restriction is time. Personally, the game is more fun since it's based less on one-time spatial judgment and more about motor skills and planning the best route for multiple prizes.
+
+![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/diy%204.jpg)
+
+![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/diy%204%20m.jpg)
+
+Circuit Diagram
+
+![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/diy%204%20c.jpg)
+
+Components Used:
+1. Nema 17 Stepper Motor 5mm Dia Shaft (20mm length)
+2. M3x10mm hex screws
+3. M5x60mm threaded screws 
+4. M5x50mm partially threaded screws
+5. M5 Shaft coupler
+6. 16mm Dia Flange Bearing 5mm bore
+7. GT2 Pulley 20 tooth Count, 5mm Bore
+8. 3D printer idler pulley
+9. Body of ballpoint pen
+10. M5 nylon lock nuts
+11. GT2 belt, 260 length
+12. LED red
+13 Arduino UNO Proto-Shield
+14 Power supply, 5v 
+15. Resistor 2.2k
+16. Arduino Mega
+17. Happ Joystick
+18. 5K Potentiometer 
+19. Stepper Wheel mount
+20. Flat washers 
+21. Micro Switch
+22. Nickel plated brackets
+
+5) Arduino Pick And Place with Robotic Arm (https://youtu.be/qrCHwLQsPjU)
+This Robot is designed to lift heavy weights. It can be used in hazardous conditions. It is lithium battery powered. It works on sensors.
+
+
+![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/diy%205.jpg)
+
+Circuit Diagram:
+![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/diy%205%20c.jpg)
+
+![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/diy%20ci.jpg)
+
+Components Used:
+1. Accelerometer
+2. Arduino Nano
+3. HC 12
+4. Joystick
+5. Robot Arm 
+6. Robot Chassis
+7. PCA9685 16 Channel 12 Bit PWM I2C-bus controlled Servo motor Driver
+8. Lithium Polymer Battery
+
+
+
 Refrences:
-The refered website are;
 
 1. [indianmart.com](http://www.indianmart.com)
 2. :researchgate.com
@@ -544,6 +629,9 @@ The refered website are;
 6. [https://youtu.be/QW5EUW0rOMg](https://youtu.be/QW5EUW0rOMg)
 7. [https://www.youtube.com/watch?v=cvT8JKsaRiY](https://www.youtube.com/watch?v=cvT8JKsaRiY)
 8. https://www.youtube.com/watch?v=D6pWuvCH8WE
+9. https://www.instructables.com/id/Tiger-Forklift/
+10. https://www.instructables.com/id/Arduino-Claw-Machine/
+11. https://rootsaid.com/pick-and-place-robot-tutorial/
 
 
 
