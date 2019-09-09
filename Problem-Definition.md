@@ -9,13 +9,13 @@
 
 |Questions such as|Answer|Objective|Function|Constraints|
 |-----|-----|-----|-----|-----|
-|1)How the loading and unloading machine will be used|It will be used as shifting items from one place to another|objective|||		
-|2)How much weight it  can lift|it can lift up to 50kg|objective|||			
+|1)How the loading and unloading machine can be used|It will be used as shifting items from one place to another|objective|||		
+|2)What is the maximum capacity of weight can it lift|it can lift up to 50kg|objective|||			
 |3)What will be the size of the machine|5ft,5ft,4ft,in length, width,and height respectively |||constraints|		
-|4) Will machine be able to sense item automatically|yes|objective|||			
+|4) Will the machine be able to sense item automatically|yes|objective|||			
 |5)Does it work on electricity or Solar panels|it works on both||function||			
 |6)Will it move from one place to another|yes||function|| 			
-|7)Does it work on Gps Or need driver|it works on both Gps and driver|objective|||			
+|7)Does it work on Gps Or needs a driver|it works on both Gps and driver|objective|||			
  |8)How much time will it take to build the machine|it may take two weeks|||constraint|			
 |9)Does it have gears to change speed|yes it has|objective|||
 |10)Is it safe enough |yes|objective|||
