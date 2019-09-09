@@ -51,7 +51,19 @@
 1)stable 2)safety 3)automatic 4)able to carry heavy weight
 
 Problem definition statement
-version 1.1
+version 1.1 Design a loading and unloading machine which can automatically sense the object and can shift item from one place to another place by using Gps .The machine should be safety from all aspect and it should be stable
+ 
+1.2 Identified Constraints
+1)The cost of machine should not exceed than 4000 rupees.2)it should be able to lift weight up to 50 kg. 3)The dimension of machine should not exceed than 5ft,5ft,and 4ft by length,width,and height respectively.4)It should be made in less than 2 weeks
+ 
+Problem defination statement version 1.2
+Design a loading and unloading machine which can automatically sense the object and can shift item from one place to another place by using Gps .The machine should be safety from all aspect and it should be stable and note that The cost of machine should not exceed more than 4000 rupees ,The dimension of machine should not exceed than 5ft,5ft,and 4ft by length,width,and height respectively and it should be able to lift weight up to 50 kg and It should be made in less than 2 weeks
+
+
+
+
+
+
 
 
 
