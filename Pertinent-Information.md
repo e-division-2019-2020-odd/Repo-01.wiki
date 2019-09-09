@@ -626,6 +626,10 @@ Cost Estimation:
 | IR Sensor | 95 |   https://www.amazon.in/Project-Proximity-follower-Obstacle-sensing/dp/B07G8R3MR7/ref=sr_1_3?keywords=ir+sensor+for+project&qid=1568017936&s=gateway&sr=8-3|
 | 9V Battery | 390 | https://www.amazon.in/Envie-9V-Rechargeable-Chargable-Batteries/dp/B00NQBWLCA/ref=sr_1_6?keywords=battery+12v+sensor+for+project&qid=1568017957&s=gateway&sr=8-6|
  | WiFi Relay | 349 |  https://www.amazon.in/eHUB-Module-ESP8266-Internet-Control/dp/B07JBC14Y4/ref=sr_1_2?keywords=relay+for+project&qid=1568017976&s=gateway&sr=8-2|
+| Roller Chain| 399|
+| LCD Module| 350| https://www.amazon.in/OLatus-Ol-Lcd-1602-I2C-Module-Arduino-Mega2560/dp/B079CMW4CY/ref=sr_1_5?crid=13GF9OHZCG9MP&keywords=lcd+display+arduino&qid=1568018974&s=gateway&sprefix=lcd+display+%2Caps%2C295&sr=8-5|
+| Arduino Kit (Wiring,LED)| 1399 | https://www.amazon.in/REES52-Arduino-Secondary-starter-BEGINNERS/dp/B079TH1XR2/ref=sr_1_2_sspa?keywords=wiring+kit+arduino&qid=1568019007&s=gateway&sr=8-2-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEyUTE1QkYwSVRBSjdYJmVuY3J5cHRlZElkPUEwNjIxMjkzMjRZR0I4OFk5WFhHVCZlbmNyeXB0ZWRBZElkPUEwMzk0NzYxM0VFMUkwWDlDQzFTUCZ3aWRnZXROYW1lPXNwX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU=|
+z
 
 
 Refrences:
