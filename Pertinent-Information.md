@@ -616,7 +616,7 @@ Components Used:
 7. PCA9685 16 Channel 12 Bit PWM I2C-bus controlled Servo motor Driver
 8. Lithium Polymer Battery
 
-Cost Estimation:
+Cost Estimation of the Project:
  
 | Component  |  Cost |  Refrence  |
   |---|---|---|
