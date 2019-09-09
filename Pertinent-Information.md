@@ -616,6 +616,16 @@ Components Used:
 7. PCA9685 16 Channel 12 Bit PWM I2C-bus controlled Servo motor Driver
 8. Lithium Polymer Battery
 
+Cost Estimation:
+ 
+| Component  |  Cost |  Refrence  |
+  |---|---|---|
+  |Arduino Board| 375 |  https://www.amazon.in/Uno-ATmega328P-Compatible-ATMEGA16U2-Arduino/dp/B015C7SC5U/ref=sr_1_3?keywords=arduino&qid=1568017614&s=gateway&sr=8-3|
+  | DC Motors | 340 |  https://www.amazon.in/Techleads-Motor-Shaft-Smart-Arduino/dp/B07SHF1B33/ref=sr_1_2?crid=3JUG5MYHP0GW9&keywords=gear+motor+for+arduino&qid=1568017548&s=gateway&sprefix=geared+motor+for+ardui%2Caps%2C401&sr=8-2|
+  | Pulley Wheels and Track Belt| 299 |  https://www.amazon.in/Pieces-Pulley-Wheels-48inch-TechDelivers/dp/B07J44TJD7/ref=sr_1_1?crid=3IE2NY97TK4VR&keywords=conveyor+belt+for+project&qid=1568017646&s=gateway&sprefix=conveyor+%2Caps%2C320&sr=8-1|
+| IR Sensor | 95 |   https://www.amazon.in/Project-Proximity-follower-Obstacle-sensing/dp/B07G8R3MR7/ref=sr_1_3?keywords=ir+sensor+for+project&qid=1568017936&s=gateway&sr=8-3|
+| 9V Battery | 390 | https://www.amazon.in/Envie-9V-Rechargeable-Chargable-Batteries/dp/B00NQBWLCA/ref=sr_1_6?keywords=battery+12v+sensor+for+project&qid=1568017957&s=gateway&sr=8-6|
+ | WiFi Relay | 349 |  https://www.amazon.in/eHUB-Module-ESP8266-Internet-Control/dp/B07JBC14Y4/ref=sr_1_2?keywords=relay+for+project&qid=1568017976&s=gateway&sr=8-2|
 
 
 Refrences:
