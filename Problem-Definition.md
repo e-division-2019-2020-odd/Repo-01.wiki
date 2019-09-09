@@ -1,5 +1,5 @@
  #  1) Need statement:  
-##  A factory need a machine to load heavy weight items from one place and to unload on another place so that it can reduce work of labor .
+##  A factory needs a machine to load heavy weight items from one place and to unload on another place so that it can reduce work of labour .
 
 ##  2) Designers: Purakaram Patel, Ritul Shah, Srajana Shet, 
 
@@ -26,7 +26,7 @@
 
 |Observation And From Lit.survey|Requirements|
 |--|--|
-|1)based on availability price in the market|The cost of machine should not exceed more than 4000|
+|1)Based on availability price in the market|The cost of machine should not exceed more than 4000|
 |2)for people to use in various places|its dimension should not exceed than 5ft,5ft, and 4ft by length,width and height|
 |3)certainly the client want some safety about machine|should be designed in a simple and easy way so that safety of machine can be done by anyone|
 |4)people want some instruction about work|the machine should has indicator to show work completion|
