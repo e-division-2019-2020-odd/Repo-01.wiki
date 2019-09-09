@@ -13,16 +13,16 @@
 |2)What is the maximum capacity of weight should it lift|It should lift up to 1000gms|||constraint|			
 |3)What should be the size of the machine|2ft,2ft,2ft,in length, width,and height respectively |||constraints|		
 |4) Do you want machine to sense the item |Yes, with the help of sensors it should sense items automatically||function||			
-|5)Do you want extra power backup |yes we want|objective|||			
+|5)Do you want extra power backup |Yes we want an extra power backup|objective|||			
 |6)Do you want to move the machine from one place to another place|Yes, it should move from one place to another||function|| 			
-|7)Do you want to control machine by remote  Or needs a driver|It should work on both remote control and driver|objective|||			
+|7)Do you want to control machine by a remote|Yes I want the machine to be remote controlled|objective|||			
  |8)In How much time you need this machine|I need it in  two months|||constraint|			
 |9)Do you want to change the speed of machine or keep it constant|Yes, it should change it speed||function||
-|10)Do you need it more safe enough |Yes, it should be safe enough|objective|||
-|11 How much budget do you have |It should be less than 4000 thousand|||constraint|			
-|12)Do you need  any indication if weight exceeds than its limit or after work completion |Yes it should shows different blinking of lights||function||			
-|13)Do you need any kind of an alarm system|Yes, i need for safety|objective|||
-|14)Do you need any emergency power backup|Yes, I need it a 9V battery for emergency power backup|objective||
+|10 How much budget do you have |It should be less than 4000 thousand|||constraint|			
+|11)Do you need  any indication if weight exceeds than its limit or after completion of work |Yes it should show different blinking of lights as an indication||function||			
+|12)Do you need any kind of an alarm system|Yes, i need it for safety|objective|||
+|13)Do you need any emergency power backup|Yes, I need it a 9V battery for emergency power backup|objective||
+| 14) How many items do you want to place on the machine at a single time| More than one | Objective||
 
 |Observation And From Lit.survey|Requirements|
 |--|--|
