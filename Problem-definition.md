@@ -56,16 +56,16 @@ version 1.1 Design a loading and unloading machine which can automatically sense
 1.2 Identified Constraints
 1)The cost of machine should not exceed than 4000 rupees.2)it should be able to lift weight up to 50 kg. 3)The dimension of machine should not exceed than 5ft,5ft,and 4ft by length,width,and height respectively.4)It should be made in less than 2 weeks
  
-Problem defination statement version 1.2
-Design a loading and unloading machine which can automatically sense the object and can shift item from one place to another place by using Gps .The machine should be safety from all aspect and it should be stable and note that The cost of machine should not exceed more than 4000 rupees ,The dimension of machine should not exceed than 5ft,5ft,and 4ft by length,width,and height respectively and it should be able to lift weight up to 50 kg and It should be made in less than 2 weeks
+Problem definition statement version 1.2
+Design a loading and unloading machine which can automatically sense the object and can shift item from one place to another place by using GPS .The machine should be safety from all aspect and it should be stable and note that The cost of machine should not exceed more than 4000 rupees ,The dimension of machine should not exceed than 5ft,5ft,and 4ft by length,width,and height respectively and it should be able to lift weight up to 50 kg and It should be made in less than 2 weeks
 
 1.3 Establish functions
 1)The machine should be working on electricity and battery 2)It should be able to traveling from one place to another
-3)indication if weight exceed or after complition of work
+3)indication if weight exceed or after completion of work
 
 Problem definition Statement 
 version 1.3
-Design a loading and unloading machine which can automatically sense the object and can shift item from one place to another place by using Gps .The machine should be safety from all aspect and it should be stable and note that The cost of machine should not exceed more than 4000 rupees ,The dimension of machine should not exceed than 5ft,5ft,and 4ft by length,width,and height respectively and it should be able to lift weight up to 50 kg and It should be made in less than 2 weeks and The machine should be working on electricity and battery also  It should be able to traveling from one place to another and should show indication if weight exceed or after complition of work.
+Design a loading and unloading machine which can automatically sense the object and can shift item from one place to another place by using GPS .The machine should be safety from all aspect and it should be stable and note that The cost of machine should not exceed more than 4000 rupees ,The dimension of machine should not exceed than 5ft,5ft,and 4ft by length,width,and height respectively and it should be able to lift weight up to 50 kg and It should be made in less than 2 weeks and The machine should be working on electricity and battery also  It should be able to traveling from one place to another and should show indication if weight exceed or after completion of work.
 
 
 
