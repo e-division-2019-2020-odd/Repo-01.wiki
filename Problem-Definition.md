@@ -3,26 +3,26 @@
 
 ##  2) Designers: Purakaram Patel, Ritul Shah, Srajana Shet, 
 
-##  3)Clients: 
+##  3)Clients: Neha P
 
 ##  4)Users: Factory labors
 
 |Questions such as|Answer|Objective|Function|Constraints|
 |-----|-----|-----|-----|-----|
 |1)How the loading and unloading machine will be used|It will be used as shifting items from one place to another|objective|||		
-|2)Till how much weight it  can lift|it can lift up to 50kg|objective|||			
+|2)How much weight it  can lift|it can lift up to 50kg|objective|||			
 |3)What will be the size of the machine|5ft,5ft,4ft,in length, width,and height respectively |||constraints|		
-|4)Can machine will be able to sense item automatically|yes|objective|||			
-|5)Does it work on electricity or has battery|it works on both||function||			
+|4) Will machine be able to sense item automatically|yes|objective|||			
+|5)Does it work on electricity or Solar panels|it works on both||function||			
 |6)Will it move from one place to another|yes||function|| 			
 |7)Does it work on Gps Or need driver|it works on both Gps and driver|objective|||			
- |8)How much time it  take to make machine ready|it may take two weeks|||constraint|			
-|9)Does it has gear to change speed|yes it has|objective|||
-|10)does it is safer|yes|objective|||
-|11)How much can it cost|less than 4000 thousand|||constraint|			
-|12)Does it show any indication if weight exceed than its limit or after work complition |yes it show different lights||function||			
-|13)Will it make more sound|no we will use silencer in that|||constraint|
-|14)is it stable|yes|objective|||
+ |8)How much time will it take to build the machine|it may take two weeks|||constraint|			
+|9)Does it have gears to change speed|yes it has|objective|||
+|10)Is it safe enough |yes|objective|||
+|11)How much will it cost|less than 4000 thousand|||constraint|			
+|12)Does it show any indication if weight exceeds than its limit or after work completion |yes it show different lights||function||			
+|13)Does it have an alarm system|Yes|||constraint|
+|14)Does it have emergency power backup|yes|objective|||
 
 |Observation And From Lit.survey|Requirements|
 |--|--|
