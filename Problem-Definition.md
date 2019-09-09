@@ -12,17 +12,17 @@
 |1)How the loading and unloading machine can be used|It will be used as shifting items from one place to another|objective|||		
 |2)What is the maximum capacity of weight can it lift|It can lift up to 50kg|objective|||			
 |3)What will be the size of the machine|5ft,5ft,4ft,in length, width,and height respectively |||constraints|		
-|4) Will the machine be able to sense item automatically|Yes|objective|||			
+|4) Will the machine be able to sense item automatically|Yes, with the help of sensors it can sense items automatically|objective|||			
 |5)Does it work on electricity or Solar panels|It works on both||function||			
-|6)Will it move from one place to another|Yes||function|| 			
+|6)Will it move from one place to another|Yes, it can move from one place to another||function|| 			
 |7)Does it work on Gps Or needs a driver|It works on both Gps and driver|objective|||			
  |8)How much time will it take to build the machine|It may take two weeks|||constraint|			
-|9)Does it have gears to change speed|Yes, it has|objective|||
-|10)Is it safe enough |Yes|objective|||
+|9)Does it have gears to change speed|Yes, it has gear mechanism|objective|||
+|10)Is it safe enough |Yes, it is safe enough|objective|||
 |11)How much will it cost|less than 4000 thousand|||constraint|			
 |12)Does it show any indication if weight exceeds than its limit or after work completion |Yes it shows different blinking of lights||function||			
 |13)Does it have an alarm system|Yes|||constraint|
-|14)Does it have emergency power backup|Yes|objective|||
+|14)Does it have emergency power backup|Yes, we have given it a 9V battery for emergency power backup|objective|||
 
 |Observation And From Lit.survey|Requirements|
 |--|--|
