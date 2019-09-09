@@ -12,7 +12,7 @@
 |1)What is purpose of loading and unloading machine |It will be used as shifting items from one place to another|objective|||		
 |2)What is the maximum capacity of weight should it lift|It should lift up to 1000gms|||constraint|			
 |3)What should be the size of the machine|2ft,2ft,2ft,in length, width,and height respectively |||constraints|		
-|4) Do you want machine to sense the item automatically|Yes, with the help of sensors it should sense items automatically||function||			
+|4) Do you want machine to sense the item |Yes, with the help of sensors it should sense items automatically||function||			
 |5)Do you want extra power backup |yes we want|objective|||			
 |6)Do you want to move from one place to another place|Yes, it should move from one place to another||function|| 			
 |7)Do you want to control machine by remote  Or needs a driver|It should work on both remote control and driver|objective|||			
@@ -34,38 +34,40 @@
 
 |Sl.no|Objectives|
 |--|--|
-|1|The machine should  automatic |
+|1|The machine should  shift item from one place to another |
 |2|The machine should be safety|
 |3|The machine should have extra power back up|
-|4|The machine should be able to carry heavy weight|
+|4|The machine should be able to control by remote or need driver|
+|5|The machine should have emergency power back up|
 
-|Objective|Automatic|safety|extra power back up|able to carry heavy weight|
+|Objective|shift item from one place to another|safety|extra power back up|remote control|
 |-----|-----|-----|-----|-----|
-|Automatic|-|0|1|0|
+|shift item from one place to another|-|0|1|0|
  |safety|1|-|1|1|
-|extra power back up|0|0|-|0|
-|able to carry heavy weight|0|1|1|-|
+|extra power backup|0|0|-|0|
+|remote control|0|1|1|-|
 
 1.1 priority wise objectives
 
-1)safety 2)able to carry heavy weight 3)automatic 4)extra power back up
+1)safety 2)remote control 3)shift item from one place to another 4)extra power backup
 
 Problem definition statement
-version 1.1 Design a loading and unloading machine which can automatically sense the object and can shift item from one place to another place by using remote control .The machine should be safety from all aspect and it should have extra back up battery
+version 1.1 Design a loading and unloading machine which can can shift item from one place to another place by using remote control .The machine should be safety from all aspect and it should have extra power backup battery
  
 1.2 Identified Constraints
 1)The cost of machine should not exceed than 4000 rupees.2)The dimension of machine should not exceed than 2ft,2ft,and 2ft by length,width,and height respectively, 3)It should be able to lift weight up to 1000gms .4)It should be made in less than 2 months
  
 Problem definition statement version 1.2
-Design a loading and unloading machine which can automatically sense the object and can shift item from one place to another place by using remote control or driver .The machine should be safety from all aspect and it should have extra power back up and note that The cost of machine should not exceed more than 4000 rupees ,The dimension of machine should not exceed than 2ft,2ft,and 2ft by length,width,and height respectively and it should be able to lift weight up to 1000gms and It should be made in less than 2 months
+Design a loading and unloading machine which can  can shift item from one place to another place by using remote control or driver .The machine should be safety from all aspect and it should have extra power backup and note that The cost of machine should not exceed more than 4000 rupees ,The dimension of machine should not exceed than 2ft,2ft,and 2ft by length,width,and height respectively and it should be able to lift weight up to 1000 gms and It should be made in less than 2 months
 
 1.3 Establish functions
 1)The machine should be able to change its speed   2)It should be able to travel from one place to another place
-3)indication if weight exceed or after completion of work 
+3)indication if weight exceed or after completion of work 4)able to sense item
 
 Problem definition Statement 
 version 1.3
-Design a loading and unloading machine which can automatically sense the object and can shift item from one place to another place by using remote control or driver .The machine should be safety from all aspect and it should have extra back up and note that The cost of machine should not exceed more than 4000 rupees ,The dimension of machine should not exceed than 2ft,2ft,and 2ft by length,width,and height respectively and it should be able to lift weight up to 1000 gms and It should be made in less than 2 months and The machine should be able to change it speed and also  It should be able to travel from one place to another and should show indication if weight exceed or after completion of work.
+Design a loading and unloading machine which  can shift item from one place to another place by using remote control or driver .The machine should be safety from all aspect and it should have extra power backup and note that The cost of machine should not exceed more than 4000 rupees ,The dimension of machine should not exceed than 2ft,2ft,and 2ft by length,width,and height respectively and it should be able to lift weight up to 1000 gms and It should be made in less than 2 months and The machine should be able to change it speed and also  It should be able to travel from one place to another and should show indication if weight exceed or after completion of work,and able to sense item
+
 
 
 
