@@ -14,7 +14,7 @@
 |3)What should be the size of the machine|2ft,2ft,2ft,in length, width,and height respectively |||constraints|		
 |4) Do you want machine to sense the item |Yes, with the help of sensors it should sense items automatically||function||			
 |5)Do you want extra power backup |yes we want|objective|||			
-|6)Do you want to move from one place to another place|Yes, it should move from one place to another||function|| 			
+|6)Do you want to move the machine from one place to another place|Yes, it should move from one place to another||function|| 			
 |7)Do you want to control machine by remote  Or needs a driver|It should work on both remote control and driver|objective|||			
  |8)In How much time you need this machine|I need it in  two months|||constraint|			
 |9)Do you want to change the speed of machine or keep it constant|Yes, it should change it speed||function||
