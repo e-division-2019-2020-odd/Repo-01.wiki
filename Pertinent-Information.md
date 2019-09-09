@@ -630,6 +630,7 @@ Cost Estimation:
 | LCD Module| 350| https://www.amazon.in/OLatus-Ol-Lcd-1602-I2C-Module-Arduino-Mega2560/dp/B079CMW4CY/ref=sr_1_5?crid=13GF9OHZCG9MP&keywords=lcd+display+arduino&qid=1568018974&s=gateway&sprefix=lcd+display+%2Caps%2C295&sr=8-5|
 | Arduino Kit | 1399 | https://www.amazon.in/REES52-Arduino-Secondary-starter-BEGINNERS/dp/B079TH1XR2/ref=sr_1_2_sspa?keywords=wiring+kit+arduino&qid=1568019007&s=gateway&sr=8-2-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEyUTE1QkYwSVRBSjdYJmVuY3J5cHRlZElkPUEwNjIxMjkzMjRZR0I4OFk5WFhHVCZlbmNyeXB0ZWRBZElkPUEwMzk0NzYxM0VFMUkwWDlDQzFTUCZ3aWRnZXROYW1lPXNwX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU=|
 | Wiring Kit| 846 | https://www.amazon.in/Generic-Jumpers-Protoboard-Solderless-Breadboard/dp/B06XMRJ2VL/ref=sr_1_30?keywords=wiring+kit+arduino&qid=1568019007&s=gateway&sr=8-30|
+| Solar Panel | 845 | https://www.amazon.in/RISHIL-WORLD-180mA-Polycrystalline-Photovoltaic/dp/B07PJK3B5K/ref=sr_1_3?crid=SYU94TOK6JFR&keywords=solar+panel+for+arduino&qid=1568019853&s=gateway&sprefix=solar+panel+for+ar%2Caps%2C345&sr=8-3|
 
 
 
