@@ -1,9 +1,9 @@
  #  1) Need statement:  
 ##  A factory need a machine to load heavy weight items from one place and to unload on another place so that it can reduce work of labor .
 
-##  2) Designers: Ritul shah, srajana shet, Purakaram patel
+##  2) Designers: Purakaram Patel, Ritul Shah, Srajana Shet, 
 
-##  3)Clients: Neha
+##  3)Clients: 
 
 ##  4)Users: Factory labors
 
