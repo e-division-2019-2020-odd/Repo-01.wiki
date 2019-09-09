@@ -10,7 +10,7 @@
 |Questions such as|Answer|Objective|Function|Constraints|
 |-----|-----|-----|-----|-----|
 |1)How the loading and unloading machine will be used|It will be used as shifting items from one place to another|objective|||		
-|2)Till how much weight it  can lift|it can lift up to 50kg||constraint||			
+|2)Till how much weight it  can lift|it can lift up to 50kg|objective|||			
 |3)What will be the size of the machine|5ft,5ft,4ft,in length, width,and height respectively |||constraints|		
 |4)Can machine will be able to sense item automatically|yes|objective|||			
 |5)Does it work on electricity or has battery|it works on both||function||			
@@ -59,7 +59,9 @@ version 1.1 Design a loading and unloading machine which can automatically sense
 Problem defination statement version 1.2
 Design a loading and unloading machine which can automatically sense the object and can shift item from one place to another place by using Gps .The machine should be safety from all aspect and it should be stable and note that The cost of machine should not exceed more than 4000 rupees ,The dimension of machine should not exceed than 5ft,5ft,and 4ft by length,width,and height respectively and it should be able to lift weight up to 50 kg and It should be made in less than 2 weeks
 
-
+1.3 Establish functions
+1)The machine should be working on electricity and battery 2)It should be traveling from one place to another
+3)indication if weight exceed or after complition of work
 
 
 
