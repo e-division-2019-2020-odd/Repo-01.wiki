@@ -10,7 +10,7 @@
 |Questions such as|Answer|Objective|Function|Constraints|
 |-----|-----|-----|-----|-----|
 |1)How the loading and unloading machine will be used|It will be used as shifting items from one place to another|objective|||		
-|2)Till how much weight it  can lift|it can lift up to 50kg||function||			
+|2)Till how much weight it  can lift|it can lift up to 50kg||constraint||			
 |3)What will be the size of the machine|5ft,5ft,4ft,in length, width,and height respectively |||constraints|		
 |4)Can machine will be able to sense item automatically|yes|objective|||			
 |5)Does it work on electricity or has battery|it works on both||function||			
@@ -20,7 +20,7 @@
 |9)Does it has gear to change speed|yes it has|objective|||
 |10)does it is safer|yes|objective|||
 |11)How much can it cost|less than 4000 thousand|||constraint|			
-|12)Does it show any indication if weight exceed than its limit|yes it show red light|||constraint|			
+|12)Does it show any indication if weight exceed than its limit or after work complition |yes it show different lights||function||			
 |13)Will it make more sound|no we will use silencer in that|||constraint|
 |14)is it stable|yes|objective|||
 
