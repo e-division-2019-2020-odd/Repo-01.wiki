@@ -5,7 +5,7 @@
 
 ##  3)Clients: Neha P
 
-##  4)Users: Factory labors
+##  4)Users: Factory Labour
 
 |Questions such as|Answer|Objective|Function|Constraints|
 |-----|-----|-----|-----|-----|
