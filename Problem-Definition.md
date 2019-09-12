@@ -30,7 +30,7 @@
 |2)for people to use in various places|its dimension should not exceed than 2ft,2ft, and 2ft by length,width and height|
 |3)certainly the client want some safety about machine|should be designed in a simple and easy way so that safety of machine can be done by anyone|
 |4)people want some instruction about work|the machine should has indicator to show work completion|
-|5)for easy to control by labour  |It should work on remote control and should have string|
+|5)for easy to control by labour  |It should work on remote control |
 
 |Sl.no|Objectives|
 |--|--|
