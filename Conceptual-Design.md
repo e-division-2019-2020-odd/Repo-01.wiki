@@ -12,6 +12,7 @@ Design a loading and unloading machine which can shift item from one place to an
 Black box model
     
 
+![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/Blackbox.jpg)
 
 
 
