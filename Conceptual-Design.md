@@ -15,6 +15,25 @@ Black box model
 ![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/Blackbox.jpg)
 
 
+LIST OF FUNCTIONS OF THE SYSTEM
+ 
+ |SL no|Functions|
+|--|--|
+|1|Sensing|
+|2|Indication|
+|3|Holding the product|
+|4|Lifting of the product|
+|5|Movement of the product|
+|6|Speed of the machine|
+|7|Placing the product|
+|8|Alarm|
+
+
+
+
+
+
+
 
 
 
