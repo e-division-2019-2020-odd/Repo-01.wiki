@@ -13,5 +13,10 @@
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/IMG_3827.jpg)
 
-4) 
+4) Automatic Vertical Hot Ring Rolling (VHRR)
+
+
+![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/IMG_3828.jpg)
+
+
 
