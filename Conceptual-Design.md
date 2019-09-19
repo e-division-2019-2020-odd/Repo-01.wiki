@@ -31,6 +31,19 @@ LIST OF FUNCTIONS OF THE SYSTEM
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/function%20tre.PNG)
 
+Morphological chart:
+
+|Function|Mean 1|Mean 2|Mean 3|Mean 4|
+|-----|-----|-----|-----|-----|
+|1)Input taking|Energy|Obstacle|Instruction|Material|
+|2)Sensing|IR sensor|Load cell sensor|Pressure sensor|Proximils sensor|
+|3)Acknowledgment|Approval of product|Indication of complitance|Alarm|Light indication|
+|4)Lifting|Fork|Crane|Robot|Hoist|
+|5)Mobility|Conveyor belt|By crane|Motor cycle|Hoist|
+|6)Speed|Electrically|Ropes|Pneumatical|Wheels|
+
+
+
 
 
 
