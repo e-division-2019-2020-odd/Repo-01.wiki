@@ -40,7 +40,7 @@ Morphological chart:
 |3)Acknowledgment|Approval of product|Indication of complitance|Alarm|Light indication|
 |4)Lifting|Fork|Crane|Robot|Hoist|
 |5)Mobility|Conveyor belt|By crane|Motor cycle|Hoist|
-|6)Speed|Electrically|Ropes|Pneumatical|Wheels|
+|6)Speed|Electrically|Ropes|Pneumatically|Wheels-Axle|
 
 
 
