@@ -41,12 +41,11 @@ Morphological chart:
 
 
 Designs:
-1) https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/R.jpg
+1) ![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/R.jpg)
 
 2) ![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/V.jpg)
 
-3)![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/S.jpg)
-
+3) ![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/S.jpg)
 
 
 
