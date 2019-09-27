@@ -37,10 +37,7 @@ Morphological chart:
 |1Sensing||IR Sensor |Load Sensor|LED |
 |2)Loading and Unloading|Rack and Pinion Mechanism|Conveyor Belt|DC Motor,Stepper Motor, Servo Motor|Stepper Motor|
 |3)Source of action|DC Motor,Stepper Motor, Servo Motor|Pulley Wheels|Rope/Chain with pulley;Metallic Plank|Hydraulic Wheels|
-|4)Lifting|Fork|Crane|Robot|Hoist|
-|5)Mobility|Conveyor belt|By crane|Motor cycle|Hoist|
-|6)Speed|Electrically|Ropes|Pneumatically|Wheels-Axle|
-
+|4)Indicator|||Sound||
 
 
 
