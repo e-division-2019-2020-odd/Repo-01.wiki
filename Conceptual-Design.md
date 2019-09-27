@@ -29,6 +29,10 @@ LIST OF FUNCTIONS OF THE SYSTEM
 
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/function%20tre.PNG)
+LIST OF FUNCTION
+1.STORING
+2.SENSING AND LOADING
+3.UNLOADING AND ACKNOWLEDGEMENT
 
 Morphological chart:
 
@@ -46,6 +50,7 @@ Designs:
 2) ![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/V.jpg)
 
 3) ![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/S.jpg)
+
 
 
 
