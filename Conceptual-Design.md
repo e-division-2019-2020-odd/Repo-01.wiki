@@ -1,6 +1,5 @@
 ## Problem defination:
-Design a loading and unloading machine which can shift item from one place to another place by using remote control or driver .The machine should be safety from all aspect and it should have extra power backup and note that The cost of machine should not exceed more than 4000 rupees ,The dimension of machine should not exceed than 2ft,2ft,and 2ft by length,width,and height respectively and it should be able to lift weight up to 1000 gms and It should be made in less than 2 months and The machine should be able to change it speed and also It should be able to travel from one place to another and should show indication if weight exceed or after completion of work,and able to sense item
-
+Design a loading and unloading machine which can shift item from one place to another place by either using remote control or regulating boards.The machine should be efficient and satisfy safety from all the parameters. It should consist of extra power backup,The dimension of  the machine should not exceed than 2ft,2ft,and 2ft by length,breadth,and height respectively. It should be able to lift the weight up to 1000 gms. It should be cost efficient ie cost of the machine should not exceed more than 4000 rupees.  It should be compact and portable. It should indicate the type and mass of the object.
 ## List of inputs and outputs of the system
 
 |Input|Output|
@@ -19,14 +18,14 @@ LIST OF FUNCTIONS OF THE SYSTEM
  
  |SL no|Functions|
 |--|--|
-|1|Sensing|
-|2|Indication|
-|3|Holding the product|
-|4|Lifting of the product|
-|5|Movement of the product|
-|6|Speed of the machine|
-|7|Placing the product|
-|8|Alarm|
+|1|Energy Supply|
+|2|Sensing of the objects|
+|3|Lifting the object|
+|4|Regulatng the speed / momentum of the machine|
+|5|Movement of the object|
+|6|Placing or Loading of object|
+|7|Unloading the object|
+|8|Alarm / Indicator|
 
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/function%20tre.PNG)
@@ -35,9 +34,9 @@ Morphological chart:
 
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|-----|-----|-----|-----|
-|1)Input taking|Energy|Obstacle|Instruction|Material|
-|2)Sensing|IR sensor|Load cell sensor|Pressure sensor|Proximils sensor|
-|3)Acknowledgment|Approval of product|Indication of complitance|Alarm|Light indication|
+|1Sensing||IR Sensor |Load Sensor|LED |
+|2)Loading and Unloading|Rack and Pinion Mechanism|Conveyor Belt|DC Motor,Stepper Motor, Servo Motor|Stepper Motor|
+|3)Source of action|DC Motor,Stepper Motor, Servo Motor|Pulley Wheels|Rope/Chain with pulley;Metallic Plank|Hydraulic Wheels|
 |4)Lifting|Fork|Crane|Robot|Hoist|
 |5)Mobility|Conveyor belt|By crane|Motor cycle|Hoist|
 |6)Speed|Electrically|Ropes|Pneumatically|Wheels-Axle|
