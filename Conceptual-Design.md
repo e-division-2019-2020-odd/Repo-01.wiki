@@ -40,6 +40,12 @@ Morphological chart:
 |4)Indicator|||Sound![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/Buzzer.jpg)||
 
 
+Designs:
+1)
+
+2) ![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/V.jpg)
+
+3)![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/S.jpg)
 
 
 
