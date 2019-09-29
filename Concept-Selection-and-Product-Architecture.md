@@ -33,32 +33,32 @@ The Best Concept Design is Design
 
 | Design Idea No. | Objective | Score Given | Justification |
 | --- | --- | --- | --- |
-|   | Safety |   |   |
-| 1 | Ease of Use |   |   |
-|   | Portability |   |   |
-|   | Use of Standard Parts |   |   |
-|   | Cost |   |   |
+|   | Safety |  18 | Loading and unloading is safer in this design as the goods are held safely between the rubber pads |
+| 1 | Ease of Use |  10 | Work done using manual mode and can be controlled remotely  |
+|   | Portability | 3  |  Can be Moved from one place to another with the help of castor |
+|   | Use of Standard Parts | 6  | Most of the parts are commonly used in mechanisms  |
+|   | Cost | -2  | Maintainance cost is high as compared to the other designs  |
 
 | Design Idea No. | Objective | Score Given | Justification |
 | --- | --- | --- | --- |
-|   | Safety |   |   |
-| 2 | Ease of Use |   |   |
-|   | Portability |   |   |
-|   | Use of Standard Parts |   |   |
-|   | Cost |   |   |
+|   | Safety |  9 |   |
+| 2 | Ease of Use | 0  |   |
+|   | Portability |  -3 |   |
+|   | Use of Standard Parts | +6  |   |
+|   | Cost |  +2 |   |
 
 | Design Idea No. | Objective | Score Given | Justification |
 | --- | --- | --- | --- |
-|   | Safety |   |   |
-| 3 | Ease of Use |   |   |
-|   | Portability |   |   |
-|   | Use of Standard Parts |   |   |
-|   | Cost |   |   |
+|   | Safety |  0 |  Datum |
+| 3 | Ease of Use | 0  |  Datum |
+|   | Portability | 0  | Datum  |
+|   | Use of Standard Parts |  0 |  Datum |
+|   | Cost | 0  |  Datum |
 
 | Design Idea No. | Objective | Score Given | Justification |
 | --- | --- | --- | --- |
-|   | Safety |   |   |
-| 4 | Ease of Use |   |   |
-|   | Portability |   |   |
-|   | Use of Standard Parts |   |   |
-|   | Cost |   |   |
+|   | Safety | -9  |   |
+| 4 | Ease of Use | -5  |   |
+|   | Portability | -3  |   |
+|   | Use of Standard Parts | 6  |   |
+|   | Cost | 2  |   |
