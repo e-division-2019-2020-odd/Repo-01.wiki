@@ -29,7 +29,7 @@ LIST OF FUNCTIONS OF THE SYSTEM
 
 GLASS BOX:
 
-https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/GB_page-0001.jpg
+![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/GB_page-0001.jpg)
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/function%20tre.PNG)
 
