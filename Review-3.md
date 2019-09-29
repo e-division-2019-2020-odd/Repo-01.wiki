@@ -17,6 +17,7 @@ Assign Weightage for the stated Objectives
 | Cost | 2|
 
 PUGH Chart
+
 | Objectives | Design Idea 1 | Design Idea 2 | Design Idea 3 | Design Idea 4 |
 | --- | --- | --- | --- | --- |
 | Safety |   |   |   |   |
