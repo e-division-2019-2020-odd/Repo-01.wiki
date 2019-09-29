@@ -62,3 +62,35 @@ The Best Concept Design is Design
 |   | Portability | -3  |   |
 |   | Use of Standard Parts | 6  |   |
 |   | Cost | 2  |   |
+
+Clusturing of Sub-Function and Functions:
+
+1.Instructions
+2.loading
+3.Un-loading
+4.Data output
+
+Functional Tree Vs Component Hierarchy:
+
+
+
+
+System Interaction Details Table
+
+| Design | Interaction | S2 | S3 |
+| --- | --- | --- | --- |
+|   |   |   |   |
+| 1 | Data |   |   |
+|   | Energy |   |   |
+
+| Design | Interaction | S1 | S3 |
+| --- | --- | --- | --- |
+|   |   |   |   |
+| 2 | Data |   |   |
+|   | Energy |   |   |
+
+| Design | Interaction | S2 | S1 |
+| --- | --- | --- | --- |
+|   |   |   |   |
+| 3 | Data |   |   |
+|   | Energy |   |   |
