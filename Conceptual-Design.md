@@ -27,10 +27,12 @@ LIST OF FUNCTIONS OF THE SYSTEM
 |7|Unloading the object|
 |8|Alarm / Indicator|
 
-Glass Box:
-![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/Glass%20Box.jpg)
+GLASS BOX:
+
+https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/GB_page-0001.jpg
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/function%20tre.PNG)
+
 LIST OF FUNCTION
 1.STORING
 2.SENSING AND LOADING
