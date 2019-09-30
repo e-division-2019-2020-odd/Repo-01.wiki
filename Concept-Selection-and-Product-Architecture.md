@@ -1,4 +1,4 @@
-Identified and Prioritised Objectives:
+**Identified and Prioritised Objectives:**
 
 1. Safety
 2. Ease of use
@@ -6,7 +6,7 @@ Identified and Prioritised Objectives:
 4. Use of standard parts 
 5. Cost
 
-Assign Weightage for the stated Objectives
+**Assign Weightage for the Stated Objectives**
 
 | Objectives |  Weightage |
 |-----|-----|
@@ -16,7 +16,7 @@ Assign Weightage for the stated Objectives
 | Use of Standard Parts | 6|
 | Cost | 2|
 
-PUGH Chart
+**PUGH Chart**
 
 | Objectives | Design Idea 1 | Design Idea 2 | Design Idea 3 | Design Idea 4 |
 | --- | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ PUGH Chart
 | -Score | -2  |   -3|  0 | -17  |
 | Total |  29 |  14 |  0 |  -9 |
 
-The Best Concept Design is Design
+The Best Concept Design is **Design 1**
 
 | Design Idea No. | Objective | Score Given | Justification |
 | --- | --- | --- | --- |
@@ -63,7 +63,7 @@ The Best Concept Design is Design
 |   | Use of Standard Parts | 6  |   |
 |   | Cost | 2  |   |
 
-Clusturing of Sub-Function and Functions:
+**Clusturing of Sub-Function and Functions:**
 
 1.Instructions
 
@@ -78,7 +78,7 @@ Functional Tree Vs Component Hierarchy:
 
 
 
-System Interaction Details Table
+**System Interaction Details Table**
 
 | Design | Interaction | S2 | S3 |
 | --- | --- | --- | --- |
