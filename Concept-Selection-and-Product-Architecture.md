@@ -66,8 +66,11 @@ The Best Concept Design is Design
 Clusturing of Sub-Function and Functions:
 
 1.Instructions
+
 2.loading
+
 3.Un-loading
+
 4.Data output
 
 Functional Tree Vs Component Hierarchy:
