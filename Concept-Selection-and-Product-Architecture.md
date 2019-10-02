@@ -57,11 +57,11 @@ The Best Concept Design is **Design 1**
 
 | Design Idea No. | Objective | Score Given | Justification |
 | --- | --- | --- | --- |
-|   | Safety | -9  |   |
-| 4 | Ease of Use | -5  |   |
-|   | Portability | -3  |   |
-|   | Use of Standard Parts | 6  |   |
-|   | Cost | 2  |   |
+|   | Safety | -9  |Not more safer because off one side loaded and not stable|
+| 4 | Ease of Use | -5  | It is more complicated and has more mechanism|
+|   | Portability | -3  |Require more energy due to heavy weight|
+|   | Use of Standard Parts | 6  | More parts are commonly used in mechanism|
+|   | Cost | 2  |It is not more expensive|
 
 **Clusturing of Sub-Function and Functions:**
 
@@ -97,3 +97,14 @@ Functional Tree Vs Component Hierarchy:
 |   |   |   |   |
 | 3 | Data |   |   |
 |   | Energy |   |   |
+
+| Design | Interaction | S4 | S1 |
+| --- | --- | --- | --- |
+|   |   |   |   |
+|4 | Data |   |   |
+|   | Energy |   |   |
+
+
+
+
+
