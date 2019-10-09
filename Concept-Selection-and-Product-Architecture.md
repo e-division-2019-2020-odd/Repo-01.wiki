@@ -73,8 +73,11 @@ The Best Concept Design is **Design 1**
 
 4.Data output
 
-Functional Tree Vs Component Hierarchy:
+Functional Tree:
 
+![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/Slide1.JPG)
+
+Component Hierarchy:
 
 
 
