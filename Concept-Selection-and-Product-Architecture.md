@@ -92,6 +92,8 @@ Justification:
 * Control unit sends input data in the form of wireless (Bluetooth) signals for actuation in response with locomotry unit.
 * Display unit displays the total count of boxes in response to control data.
 
+
+
 | Locomotive  || Design | Interaction | Control Unit| Loading & Unloading Machine |
 | --- | --- | --- | --- |
 |   |   |   |   |
@@ -99,6 +101,8 @@ Justification:
 |   | Material | 0  | 0  |
 |   | Energy | 0  |  1 |
 |   | Technical Arrangement | 0  |  1 |
+
+
 
 Justification:
 * Locomotory unit responses the input data provided by control unit for actuation(Data).
