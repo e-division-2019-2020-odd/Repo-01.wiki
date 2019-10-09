@@ -33,9 +33,9 @@ The Best Concept Design is **Design 1**
 
 | Design Idea No. | Objective | Score Given | Justification |
 | --- | --- | --- | --- |
-|   | Safety |  18 | Loading and unloading is safer in this design as the goods are held safely between the rubber pads |
+|   | Safety |  18 | Slider mechanism suits for a robotic arm for both easier and faster movement |
 | 1 | Ease of Use |  10 | Work done using manual mode and can be controlled remotely  |
-|   | Portability | 3  |  Can be Moved from one place to another with the help of castor |
+|   | Portability | 3  |  It is stable with a proper base making it rugged and not loose portability factor on repeated usage. |
 |   | Use of Standard Parts | 6  | Most of the parts are commonly used in mechanisms  |
 |   | Cost | -2  | Maintainance cost is high as compared to the other designs  |
 
@@ -57,11 +57,11 @@ The Best Concept Design is **Design 1**
 
 | Design Idea No. | Objective | Score Given | Justification |
 | --- | --- | --- | --- |
-|   | Safety | -9  |Not more safer because off one side loaded and not stable|
-| 4 | Ease of Use | -5  | It is more complicated and has more mechanism|
-|   | Portability | -3  |Require more energy due to heavy weight|
+|   | Safety | -9  |Not more safer because of one side loading and not stable|
+| 4 | Ease of Use | -5  | It is more complicated and has more mechanisms|
+|   | Portability | -3  |Requires more energy due to heavy weight transportation|
 |   | Use of Standard Parts | 6  | More parts are commonly used in mechanism|
-|   | Cost | 2  |It is not more expensive|
+|   | Cost | 2  |Cost effective|
 
 **Clusturing of Sub-Function and Functions:**
 
