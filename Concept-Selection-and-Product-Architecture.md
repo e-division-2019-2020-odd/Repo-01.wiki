@@ -80,29 +80,48 @@ Functional Tree Vs Component Hierarchy:
 
 **System Interaction Details Table**
 
-| Design | Interaction | S2 | S3 |
+| Design | Interaction | Control Unit| Loading & Unloading Machine |
 | --- | --- | --- | --- |
 |   |   |   |   |
-| 1 | Data |   |   |
-|   | Energy |   |   |
+|  1 | Material |  0 | 0  |
+|  | Data |  1 |  0 |
+|   | Energy |  0 | 0  |
+|   | Technical Arrangement |  0 | 0  |
 
-| Design | Interaction | S1 | S3 |
-| --- | --- | --- | --- |
-|   |   |   |   |
-| 2 | Data |   |   |
-|   | Energy |   |   |
+Justification:
+* Control unit sends input data in the form of wireless (Bluetooth) signals for actuation in response with locomotry unit.
+* Display unit displays the total count of boxes in response to control data.
 
-| Design | Interaction | S2 | S1 |
+| Locomotive  || Design | Interaction | Control Unit| Loading & Unloading Machine |
 | --- | --- | --- | --- |
 |   |   |   |   |
-| 3 | Data |   |   |
-|   | Energy |   |   |
+| 2 | Data | 1  |  1 |
+|   | Material | 0  | 0  |
+|   | Energy | 0  |  1 |
+|   | Technical Arrangement | 0  |  1 |
 
-| Design | Interaction | S4 | S1 |
+Justification:
+* Locomotory unit responses the input data provided by control unit for actuation(Data).
+* Locomotory unit sends data in response to load and unload the material/product(Data).
+* Energy is transferred from locomotive to pick and place unit in order to achieve arm movement(Energy).
+* **Loading and Unloading** is longitudinally aligned to locomotive unit.(Tech Arrangement).
+
+Loading And Unloading 
+
+| Design | Interaction | Control Unit| Loading & Unloading Machine |
 | --- | --- | --- | --- |
 |   |   |   |   |
-|4 | Data |   |   |
-|   | Energy |   |   |
+| 3 | Data |  0 | 1  |
+|   | Material | 0  | 0  |
+|   | Energy | 0  |  1 |
+|   | Technical Arrangement | 0  |  1 |
+
+Justification:
+* Loading and Unloading machine recives data to lift and place the product is response to locomotory unit (Data).
+* Energy is transformed from locomotory to pick and place unit is order to complete arm movement.
+* Lifting and placing (Robotic Arm) is longitudinally aligned to locomotive unit(Tech Arrangement).
+
+
 
 
 
