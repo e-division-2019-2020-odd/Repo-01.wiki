@@ -97,13 +97,13 @@ Justification:
 
 
 
-| Locomotive || Design | Interaction | Control Unit| Loading & Unloading Machine |
+| Locomotive | Design | Interaction | Control Unit| Loading & Unloading Machine |
 | ----- | ----- | ----- | ----- | ----- |
-|   |   |   |   |
-| 2 | Data | 1  |  1 |
-|   | Material | 0  | 0  |
-|   | Energy | 0  |  1 |
-|   | Technical Arrangement | 0  |  1 |
+|   |   |   |   | |
+| 2 | Data | 1  |  1 | |
+|   | Material | 0  | 0 | |
+|   | Energy | 0  |  1 | |
+|   | Technical Arrangement | 0  |  1 | |
 
 
 
