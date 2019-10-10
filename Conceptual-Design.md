@@ -29,7 +29,7 @@ LIST OF FUNCTIONS OF THE SYSTEM
 
 GLASS BOX:
 
-![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/GB_page-0001.jpg)
+![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/Untitled.jpg)
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/function%20tre.PNG)
 
@@ -42,7 +42,7 @@ Morphological chart:
 
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|-----|-----|-----|-----|
-|1)Sensing|![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/pressure-sensor-500x500.jpg)|IR Sensor ![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/IR%20Sensor.jpg)|Load Sensor![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/Load%20sensor.jpg)|LED ![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/LED.jpg)|
+|1)Sensing|IR Sensor ![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/IR%20Sensor.jpg)|IR Sensor ![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/IR%20Sensor.jpg)|Load Sensor![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/Load%20sensor.jpg)|Touch Sensor |
 |2)Loading and Unloading|Rack and Pinion Mechanism![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/R%26P%20Mechanism.jpg)|Conveyor Belt![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/Conveyor%20Belt.jpg)|DC Motor![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/DC%20Motor.jpg),Stepper Motor![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/Stepper%20Motor.jpg), Servo Motor![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/Servo%20Motor.jpg)|Stepper Motor![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/Stepper%20Motor.jpg)|
 |3)Source of action|DC Motor![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/DC%20Motor.jpg),Stepper Motor![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/Stepper%20Motor.jpg), Servo Motor![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/Servo%20Motor.jpg)|Pulley Wheels![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/Pulley%20Wheel1.jpg)|Rope/Chain with pulley;Metallic Plank ![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/RopeChain.jpg)|Hydraulic Wheels ![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/Hydraulic%20Wheel.png)|
 |4)Indicator|||Sound![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/Buzzer.jpg)||
