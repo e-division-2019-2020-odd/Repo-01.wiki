@@ -20,9 +20,9 @@
 
 | Objectives | Design Idea 1 | Design Idea 2 | Design Idea 3 | Design Idea 4 |
 | --- | --- | --- | --- | --- |
-| Safety | +(+18)  |+9   |Datum   |-(-9)  |
-| Ease of Use | +(+10)  |0   |Datum   |-(-5)   |
-| Portability | +3  |-(-3)   |Datum   |-(-3)  |
+| Safety | (+18)  |+9   |Datum   |(-9)  |
+| Ease of Use | (+10)  |0   |Datum   |(-5)   |
+| Portability | +3  |(-3)   |Datum   |-(-3)  |
 | Use of Standard Parts |+6   |+6   |Datum   |+6   |
 | Cost | -(-2)  |+2   | Datum  |+2   |
 | + Score | 31  | 17  |  0 | 8 |
