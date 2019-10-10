@@ -22,9 +22,9 @@
 | --- | --- | --- | --- | --- |
 | Safety | (+18)  |+9   |Datum   |(-9)  |
 | Ease of Use | (+10)  |0   |Datum   |(-5)   |
-| Portability | +3  |(-3)   |Datum   |-(-3)  |
+| Portability | +3  |(-3)   |Datum   |(-3)  |
 | Use of Standard Parts |+6   |+6   |Datum   |+6   |
-| Cost | -(-2)  |+2   | Datum  |+2   |
+| Cost | (-2)  |+2   | Datum  |+2   |
 | + Score | 31  | 17  |  0 | 8 |
 | -Score | -2  |   -3|  0 | -17  |
 | Total |  29 |  14 |  0 |  -9 |
