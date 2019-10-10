@@ -37,15 +37,15 @@ The Best Concept Design is **Design 1**
 | 1 | Ease of Use |  10 | Work done using manual mode and can be controlled remotely  |
 |   | Portability | 3  |  It is stable with a proper base making it rugged and not loose portability factor on repeated usage. |
 |   | Use of Standard Parts | 6  | Most of the parts are commonly used in mechanisms  |
-|   | Cost | -2  | Maintainance cost is high as compared to the other designs  |
+|   | Cost | -2  | Maintenance cost is high as compared to the other designs  |
 
 | Design Idea No. | Objective | Score Given | Justification |
 | --- | --- | --- | --- |
-|   | Safety |  9 |   |
-| 2 | Ease of Use | 0  |   |
-|   | Portability |  -3 |   |
-|   | Use of Standard Parts | +6  |   |
-|   | Cost |  +2 |   |
+|   | Safety |  9 | No manual work is needed  |
+| 2 | Ease of Use | 0  | The expert only can operate this design as it consists of complicated mechanisms  |
+|   | Portability |  -3 | This design cannot be shifted from one place to another easily as compared to other designs  |
+|   | Use of Standard Parts | +6  | Standard parts like speed regulator,IR sensor,DC motors have been used   |
+|   | Cost |  +2 |  Cost efficient |
 
 | Design Idea No. | Objective | Score Given | Justification |
 | --- | --- | --- | --- |
