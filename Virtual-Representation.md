@@ -1,12 +1,21 @@
 1) Ritul Shah (531) 
 ** Conveyor Belt** 
 
+![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/R1.jpg)
 
 
+![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/R2.jpg)
 
+Dimensions:
+1) Conveyor Belt : Thickness=50mm
+                   Length=16cm
 
-
-
+2) Cylindrical Base: Diameter= 4cm
+                     Length=6cm
+                     Thickness=4mm
+3) DC Motor: Diameter=28.5 mm
+              length (body only)=63mm                 
+              Weight=300gms
 
 Bill of Materials:
 
