@@ -26,5 +26,6 @@ Bill of Materials:
 | 3 | IR Sensor |         - |   |         1 | 113/- |
 | 4 | Conveyor Belt |  Denim Cloth |  16 cm |          1 | 150/- |
 | 5 | Cylindrical Base | Acrylic Sheet | 4 cm Diameter |           2 | 50/- |
-
+| 6 | Female headers and Male headers| Wires |Used to connect different parts of the machines | 10-11 | 
+| 7 | Breadboard | White Plastic |  A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate| 1 | 125/- |
 
