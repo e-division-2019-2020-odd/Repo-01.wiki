@@ -29,3 +29,7 @@ Bill of Materials:
 | 6 | Female headers and Male headers| Wires |Used to connect different parts of the machines | 10-11 | 
 | 7 | Breadboard | White Plastic |  A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate| 1 | 125/- |
 
+Flow Chart:
+
+https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/Flow%20Chart%201.pdf
+
