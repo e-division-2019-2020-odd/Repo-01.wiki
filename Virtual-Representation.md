@@ -20,7 +20,7 @@ Dimensions:
 Bill of Materials:
 
 | Sl No. | Part Name | Material which the part is made up of | Description of the part | Quantity Required | Price |
-| --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- || --- |
 | 1 | DC Geared Motor |           - | 12V 300rpm |       2 | 425/-  |
 | 2 | Arduino Mega 2560 |         - | 5x5x5 cm |        1 | 781/- |
 | 3 | IR Sensor |         - |   |         1 | 113/- |
@@ -28,6 +28,7 @@ Bill of Materials:
 | 5 | Cylindrical Base | Acrylic Sheet | 4 cm Diameter |           2 | 50/- |
 | 6 | Female headers and Male headers| Wires |Used to connect different parts of the machines | 10-11 | 
 | 7 | Breadboard | White Plastic |  A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate| 1 | 125/- |
+| 8 |Motor Driver Board Module |  - |   L298N |          1 | 115/- |
 
 Flow Chart:
 
