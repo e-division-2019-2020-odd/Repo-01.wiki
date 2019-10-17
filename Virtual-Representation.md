@@ -20,7 +20,7 @@ Dimensions:
 Bill of Materials:
 
 | Sl No. | Part Name | Material which the part is made up of | Description of the part | Quantity Required | Price |
-| --- | --- | --- | --- | --- | --- || --- |
+| --- | --- | --- | --- | --- | --- |
 | 1 | DC Geared Motor |           - | 12V 300rpm |       2 | 425/-  |
 | 2 | Arduino Mega 2560 |         - | 5x5x5 cm |        1 | 781/- |
 | 3 | IR Sensor |         - |   |         1 | 113/- |
