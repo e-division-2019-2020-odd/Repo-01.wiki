@@ -31,7 +31,7 @@ Bill of Materials:
 
 Flow Chart:
 
-https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/Flow%20Chart%201.pdf
+![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/Flow%20Chart%201.jpg)
 
 Circuit Diagram: 
 
