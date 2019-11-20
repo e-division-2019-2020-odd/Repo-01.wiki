@@ -41,3 +41,4 @@ Circuit Diagram:
 Model Assembly:
 ![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(62).png)
 
+![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(63).png)
