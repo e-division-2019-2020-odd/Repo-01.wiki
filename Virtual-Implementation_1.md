@@ -39,6 +39,10 @@ Circuit Diagram:
 ![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/Circuit.png)
 
 Model Assembly:
-![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(62).png)
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(63).png)
+
+Circuit Diagram: 
+
+![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(64).png)
+
