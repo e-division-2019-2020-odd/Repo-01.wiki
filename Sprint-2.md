@@ -13,3 +13,5 @@ The fabrication process involves 4 Servo Motors,2 SG90 and 2 MG996 and 2 dc moto
 ![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/S2.jpg)
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/S21.jpg)
+
+![](https://github.com/e-division-2019-2020-odd/Repo-01/blob/master/IMG_6881.jpg)
