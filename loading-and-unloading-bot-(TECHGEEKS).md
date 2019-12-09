@@ -1,4 +1,4 @@
 # loading and unloading bot
 ## This bot consists of a four wheeled lifting machine and a conveyor system .The lifting machine is made up of four wheels (2 dc motors of 60rpm) , base and shoulder arm is contolled by the servo motor (MG996) which can lift up to 2kgs, elbow arm is controlled by 2 servo motor (sg90) which can lift up to 1kg. it is further connected by aurdino mega 2560 and 2 channel relay. The bot moves to the inital position and lifts the object by the help of gripper and moves towards the conveyor system and drops the object.
 
-## conveyor system is built using wooden blocks and nylon belt which rotates back and forth . This mechanism is controlled by 2 dc motors () and 12 volt battery . This system carries the object along and drops it in the specified destination .  
+## conveyor system is built using wooden blocks and nylon belt which rotates back and forth . This mechanism is controlled by 2 dc motors (60RPM) and 12 volt battery . This system carries the object along and drops it in the specified destination .  
